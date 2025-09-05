@@ -1,0 +1,100 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #fff8f0; /* cor clara de fundo */
+    background-image: 
+        radial-gradient(#ffcdd4 10%, transparent 10%),
+        radial-gradient(#ffcdd4 10%, transparent 10%);
+    background-position: 0 0, 25px 25px;
+    background-size: 50px 50px; /* padrão fofo de bolinhas */
+    color: #333;
+    text-align: center; /* centraliza o texto */
+}
+
+header {
+    background: #ffcdd4;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 800px;
+    background-color: rgba(255, 255, 255, 0.8); /* suaviza o fundo para destacar o conteúdo */
+    border-radius: 12px;
+}
+
+h2 {
+    color: #f3BCC0;
+}
+
+footer {
+    background: #ffcdd4;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}
+
+.galeria {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.animal {
+    background: rgba(255, 255, 255, 0.9);
+    border: 1px solid #ddd;
+    padding: 10px;
+    border-radius: 12px;
+    width: 200px;
+    text-align: center;
+}
+
+.animal img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    margin: auto;
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 15px;
+    border-radius: 12px;
+}
+
+form input, form textarea, form button {
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+form button {
+    background: #ffcdd4;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+form button:hover {
+    background: #EFD1C6;
+}
